@@ -15,3 +15,4 @@
 *.so
 /a.out
 /json_example
+/tmp/
