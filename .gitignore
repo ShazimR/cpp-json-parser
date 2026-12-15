@@ -1,0 +1,17 @@
+# Out-of-source CMake builds
+/build/
+/build-*/
+/cmake-build-*/
+
+# Local CMake and editor settings
+/CMakeUserPresets.json
+/compile_commands.json
+/.cache/clangd/
+/.vscode/
+
+# Manual compiler output
+*.o
+*.a
+*.so
+/a.out
+/json_example
