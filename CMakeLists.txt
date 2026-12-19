@@ -5,6 +5,7 @@ project(cpp_json_parser VERSION 0.1.0 LANGUAGES CXX)
 add_library(json
     src/value.cpp
     src/serializer.cpp
+    src/lexer.cpp
 )
 
 target_compile_features(json PUBLIC cxx_std_20)
@@ -16,9 +17,17 @@ target_include_directories(json
 
 target_compile_options(json PRIVATE
     -Wall
+    -Werror
     -Wextra
     -Wpedantic
     -Wshadow
+    -Wnull-dereference
+    -Wlogical-op
+    -Wduplicated-cond
+    -Wduplicated-branches
+    -Wconversion
+    -Wsign-conversion
+    -Wswitch-enum
 )
 
 add_executable(json_example examples/main.cpp)

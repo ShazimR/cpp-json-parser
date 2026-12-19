@@ -1,4 +1,3 @@
-// Keep the checks active in release builds too.
 #ifdef NDEBUG
 #undef NDEBUG
 #endif
